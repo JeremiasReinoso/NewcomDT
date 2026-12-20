@@ -178,7 +178,7 @@ export const TrainingsPage: React.FC = () => {
         <div>
           <h1>Planificación de Entrenamientos</h1>
           <p>
-            Organizá tu biblioteca de ejercicios, planificá sesiones y registrá lo efectivamente trabajado.
+            Podes organizar tus entrenamientos de una mejor manera
           </p>
         </div>
         <div className="row-gap">
